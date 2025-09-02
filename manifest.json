@@ -1,0 +1,28 @@
+{
+  "name": "Cookie Clicker - Win Real Money",
+  "short_name": "Cookie Clicker",
+  "description": "A fun cookie clicking game where you can win real money!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#4a6cf7",
+  "theme_color": "#4a6cf7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
